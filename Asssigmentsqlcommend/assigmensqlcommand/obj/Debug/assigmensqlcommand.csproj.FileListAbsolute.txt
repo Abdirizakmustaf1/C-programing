@@ -1,0 +1,11 @@
+C:\Users\hp\source\repos\assigmensqlcommand\assigmensqlcommand\bin\Debug\assigmensqlcommand.exe.config
+C:\Users\hp\source\repos\assigmensqlcommand\assigmensqlcommand\bin\Debug\assigmensqlcommand.exe
+C:\Users\hp\source\repos\assigmensqlcommand\assigmensqlcommand\bin\Debug\assigmensqlcommand.pdb
+C:\Users\hp\source\repos\assigmensqlcommand\assigmensqlcommand\obj\Debug\assigmensqlcommand.csproj.AssemblyReference.cache
+C:\Users\hp\source\repos\assigmensqlcommand\assigmensqlcommand\obj\Debug\assigmensqlcommand.Form1.resources
+C:\Users\hp\source\repos\assigmensqlcommand\assigmensqlcommand\obj\Debug\assigmensqlcommand.Properties.Resources.resources
+C:\Users\hp\source\repos\assigmensqlcommand\assigmensqlcommand\obj\Debug\assigmensqlcommand.csproj.GenerateResource.cache
+C:\Users\hp\source\repos\assigmensqlcommand\assigmensqlcommand\obj\Debug\assigmensqlcommand.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\assigmensqlcommand\assigmensqlcommand\obj\Debug\assigmensqlcommand.exe
+C:\Users\hp\source\repos\assigmensqlcommand\assigmensqlcommand\obj\Debug\assigmensqlcommand.pdb
+C:\Users\hp\source\repos\assigmensqlcommand\assigmensqlcommand\obj\Debug\assigmensqlcommand.exe.config
